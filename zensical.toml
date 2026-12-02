@@ -54,7 +54,9 @@ Copyright &copy; 2026 Denis Shragin
         { "Comment écrire un commentaire" = "index.md" },
         { "Réception" = "reception.md" },
         { "Chimie" = "chimie.md" },
+        { "Microbiologie" = "microbiologie.md" },
         { "Inter-paramètres" = "inter-param.md" },
+        { "Chimie_Longueuil" = "chimie_longueuil.md" },
 #        { "Get started" = "get_started.md" },
 #        { "Markdown in 5min" = "markdown.md" },
 ]
@@ -325,4 +327,10 @@ features = [
 # emoji_index = "zensical.extensions.emoji.twemoji" 
 # emoji_generator = "zensical.extensions.emoji.to_svg"
 
+[project.plugins.offline]
+enabled = true
 
+[project.extra]
+polyfills = [
+  { path = "js/iframe-worker-shim.js", type = "text/javascript", async = false, defer = false },
+]

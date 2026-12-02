@@ -19,6 +19,11 @@
     ```
 
 ## Prélèvement
+
+=== "Heure non fournie sur CP"
+    ```
+    L'heure exacte du prélèvement n'a pas été fournie par le client.
+    ```
 === "Point d'échantillonage"
     ```
     Point d'échantillonage : 
@@ -33,8 +38,9 @@
     ```
 === "Date absente"
     ```
-    La date de prélèvement n'a pas été indiquée par le client. La date de la veille de la réception a été indiquée par default.
+    La date du prélèvement n'a pas été indiquée par le client. La date de la veille de la réception a été indiquée par default.
     ```
+
 === "Autorisation"
     ```
     Autorisation à transmettre les résultats d'analyses aux préleveurs.
@@ -83,16 +89,17 @@
     ```
 === "Commentaires à la réception"
     ```
-    Commentaires à la réception : *.
-    ```
-=== "Débit"
-    ```
-    Commentaires du client : Débit : m3/j.
+    Commentaires à la réception : 
     ```
 === "BNQ"
     ```
     Commentaires du client : Normes et limites du BNQ. Échantillonneur # * .
     ```
+=== "Débit"
+    ```
+    Commentaires du client : Débit : m3/j.
+    ```
+
 
 ## Unités
 === "Température, °C"
@@ -241,10 +248,6 @@ L'échantillon pour l'analyse des Métaux dissous a été filtré et préservé 
     ```
     L'échantillon pour l'analyse de la Demande biochimique en oxygène carbonée a été congelé à la réception au laboratoire. 
     ```
-=== "DBO totale et DBO carbonée"
-    ```
-    Les échantillons pour l'analyse de la Demande biochimique en oxygène totale et de la Demande biochimique en oxygène carbonée ont été congelés à la réception au laboratoire. 
-    ```
 === "DBO dissous"
     ```
     L'échantillon pour l'analyse de la Demande biochimique en oxygène dissous a été congelé à la réception au laboratoire. 
@@ -289,6 +292,10 @@ L'échantillon pour l'analyse des Métaux dissous a été filtré et préservé 
 === "Congélation au laboratoire"
     ```
     L'échantillon a été congelé au laboratoire afin de prolonger le délai de conservation.
+    ```
+=== "Congélation au laboratoire"
+    ```
+    L'échantillon a été congelé le DD-MM-AAAA
     ```
 
 ## Délai de conservation dépassé (1 analyse)
@@ -355,6 +362,11 @@ L'échantillon pour l'analyse des Métaux dissous a été filtré et préservé 
     ```
 
 ## Anglais
+
+### Heure non fournie sur CP
+```
+The exact sampling time was not provided by the client.
+````
 ### BOD Frozen-client
 
 === "Total BOD"
@@ -384,7 +396,17 @@ L'échantillon pour l'analyse des Métaux dissous a été filtré et préservé 
     ```
     The sample for Dissolved Carbonaceous Biochemical Oxygen Demand analysis was frozen upon reception at the laboratory.
     ```
-### pH expired
-```
-The pH analysis was performed after the holding time has expired.
-```
+### The sample holding time was exceeded prior to analysis. 
+
+=== "pH"
+    ```
+    pH : The sample holding time was exceeded prior to analysis. 
+    ```
+=== "DBOt"
+    ```
+    Total Biochemical Oxygen Demand analysis : The sample holding time was exceeded prior to analysis. 
+    ```
+=== "DBOc"
+    ```    
+    Carbonaceous Biochemical Oxygen Demand analysis : The sample holding time was exceeded prior to analysis. 
+    ```
